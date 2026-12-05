@@ -21,7 +21,7 @@ Clone `main` and install the dependencies. These commands use
 Windows PowerShell and Python 3.12.
 
 ```powershell
-git clone --single-branch --branch main https://github.com/Sudheendra18/Anemia-BTP.git
+git clone --single-branch --branch main https://github.com/Subhankar191/Anemia-Screening.git
 cd Anemia-BTP
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt -r requirements-capture.txt
